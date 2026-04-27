@@ -1,0 +1,4 @@
+interface:
+  display_name: "COPS Rollcall Writer"
+  short_description: "Write Epsilon roll calls with Warden-accurate command voice"
+  default_prompt: "Write a COPS rollcall or LAPD Blues scene by loading the Epsilon lore first, then loading the relevant voice pack so the phrasing, assignments, and institutional pressure sound like the right character."

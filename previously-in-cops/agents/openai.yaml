@@ -1,0 +1,4 @@
+interface:
+  display_name: "Previously in COPS"
+  short_description: "Pull chronicle continuity before recap"
+  default_prompt: "Use $previously-in-cops to gather the relevant COPS scenario pages, backstories, key NPCs, groups, and active consequences from Notion, then prepare a compact continuity bundle for recap or state-of-play analysis."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "COPS LAPD Blues Synopsis Writer"
+  short_description: "Write the Chronicle paragraph about how a scenario impacts Epsilon and Warden"
+  default_prompt: "Write or rewrite the LAPD Blues paragraph for a COPS Chronicle entry by reading the actual scenario page first, then explain in French what the scenario reveals about Warden, Groupe Epsilon, the hierarchy pressure around them, and why that matters later in the chronicle."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "COPS NPC Generator"
+  short_description: "Build strict, vivid COPS NPC sheets"
+  default_prompt: "Use $cops-npc-generator to create a full COPS NPC in the exact markdown format, with coherent stats, quotes, items, and photo prompt."
+

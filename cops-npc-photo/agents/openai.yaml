@@ -1,0 +1,4 @@
+interface:
+  display_name: "COPS NPC Photo"
+  short_description: "Generate raw realistic COPS portraits"
+  default_prompt: "Use $cops-npc-photo to generate and iterate a raw ultra-realistic portrait for this COPS NPC, then stop only after I approve one version."

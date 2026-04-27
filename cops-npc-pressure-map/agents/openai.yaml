@@ -1,0 +1,4 @@
+interface:
+  display_name: "NPC Pressure Map"
+  short_description: "Map evolving NPC and faction pressure"
+  default_prompt: "Use $cops-npc-pressure-map to map how key COPS NPCs, groups, and hierarchy relationships changed, what pressures they are under now, and what debts, leverage, or likely movements shape the current chronicle state."

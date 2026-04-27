@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scenario Inspiration"
+  short_description: "Find strong COPS episode starters"
+  default_prompt: "Use $cops-scenario-inspiration to first remind me where the campaign currently stands from the latest dated scenario state, then workshop 2 to 4 possible COPS episode directions with narrowing questions before developing a backbone."

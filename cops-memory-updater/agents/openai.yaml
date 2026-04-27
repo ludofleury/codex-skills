@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chronicle Memory"
+  short_description: "Update long COPS continuity memory"
+  default_prompt: "Use $cops-memory-updater to record my continuity correction or table outcome into the living COPS chronicle memory so later recap, pressure mapping, and scenario work use the updated state."

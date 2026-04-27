@@ -1,0 +1,4 @@
+interface:
+  display_name: "COPS NPC To Notion"
+  short_description: "Insert finalized COPS NPCs into Notion"
+  default_prompt: "Use $cops-npc-to-notion to insert this finalized COPS NPC into the Notion Donner Casting database without losing any markdown content."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "LA Week Signal"
+  short_description: "Pull real LA week pressure for COPS scenario design"
+  default_prompt: "Resolve a Los Angeles week from a date anchor, gather real events and civic pressure for that week, and translate them into believable police consequences, side lanes, and setup material for a COPS scenario."

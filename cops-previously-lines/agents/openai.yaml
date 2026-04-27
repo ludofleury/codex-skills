@@ -1,0 +1,4 @@
+interface:
+  display_name: "Previously Lines"
+  short_description: "Write clear COPS continuity recap lines"
+  default_prompt: "Use $cops-previously-lines to turn the latest relevant COPS continuity into a short, clear 'what happened previously' block that captures both major consequences and small details with large impact."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "COPS Scenario Synopsis Writer"
+  short_description: "Write faithful MJ chronicle synopses from the real scenario pages"
+  default_prompt: "Write or rewrite a COPS scenario synopsis for MJ use by reading the full scenario page first, then only the necessary linked backstories, and produce a precise French paragraph that explains how the scenario starts, what it opens into, and why it matters to the chronicle."

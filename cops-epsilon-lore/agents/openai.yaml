@@ -1,0 +1,4 @@
+interface:
+  display_name: "COPS Epsilon Lore"
+  short_description: "Route Epsilon/Warden lore work through the right Notion sources"
+  default_prompt: "Use the local Epsilon/Warden lore pack first, then route live Notion research through the skill's search playbook so you start in the right database, preserve chronology and tone, and update the canon if new findings materially change the understanding."
